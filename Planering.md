@@ -2,7 +2,7 @@
 Jag tänker skapa en hemsida som visar tiden till den 25e mars, samt visar bilder från den 25e mars 2017. Det kommer finnas en första sida med en stor klocka som räknar ner, en sida med information om den 25e mars 2017 och en sida med ett bildgalleri. 
 
 ### 2. Skisser
-Skiss över index på mobil:
+Skiss över index på mobil:\n
 Skiss över about på mobil:
 Skiss över gallery på mobil:
 Skiss över index på desktop:
