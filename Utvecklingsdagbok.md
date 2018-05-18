@@ -1,6 +1,17 @@
 # Välkommen till min utvecklingsdagbok
 
 
+# 2018-05-18
+## Vad har jag gjort idag?
+* La in en mina hanterade bilder.
+* Bildhanterade min bakgrundsbild.
+## Vad har jag lärt mig?
+* Lite mer PS.
+* Hur man skapar lagermaskar
+## Vad ska jag göra nästa gång?
+* Fortsätta med bildhantering. 
+* Lägga till fler sidor om jag hinner. 
+
 # 2018-05-04
 ## Vad har jag gjort idag?
 * Jag fixade med färgerna på min första sida.
